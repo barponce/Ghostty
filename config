@@ -1,0 +1,77 @@
+# Ghostty Configuration
+# Matching nvim Kanagawa theme setup
+
+# Font Configuration
+font-family = "JetBrainsMono Nerd Font"
+font-size = 14
+font-thicken = true
+
+# Kanagawa Wave Theme Colors
+# Background and Foreground
+background = #1f1f28
+foreground = #dcd7ba
+
+# Cursor
+cursor-color = #c8c093
+cursor-text = #1f1f28
+cursor-style = block
+cursor-style-blink = true
+
+# Selection
+selection-background = #2d4f67
+selection-foreground = #dcd7ba
+
+# Normal Colors
+palette = 0=#090618
+palette = 1=#c34043
+palette = 2=#76946a
+palette = 3=#c0a36e
+palette = 4=#7e9cd8
+palette = 5=#957fb8
+palette = 6=#6a9589
+palette = 7=#c8c093
+
+# Bright Colors
+palette = 8=#727169
+palette = 9=#e82424
+palette = 10=#98bb6c
+palette = 11=#e6c384
+palette = 12=#7fb4ca
+palette = 13=#938aa9
+palette = 14=#7aa89f
+palette = 15=#dcd7ba
+
+# Window Configuration
+window-padding-x = 10
+window-padding-y = 10
+window-decoration = true
+
+# Performance
+resize-overlay = never
+
+# Tab Configuration
+# Tab bar settings are controlled by window-theme
+
+# Shell Integration
+shell-integration = detect
+shell-integration-features = cursor,sudo,title
+
+# Copy/Paste Settings
+copy-on-select = true
+
+# Mouse Settings
+mouse-hide-while-typing = true
+
+# Window Transparency (optional - adjust or remove if you prefer solid)
+background-opacity = 0.95
+
+# Keybindings (macOS standard - won't conflict with nvim)
+keybind = super+c=copy_to_clipboard
+keybind = super+v=paste_from_clipboard
+keybind = super+t=new_tab
+keybind = super+w=close_surface
+keybind = super+n=new_window
+
+# Navigate between splits
+keybind = super+shift+left_bracket=goto_split:previous
+keybind = super+shift+right_bracket=goto_split:next
